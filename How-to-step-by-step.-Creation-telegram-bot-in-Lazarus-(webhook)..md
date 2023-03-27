@@ -23,11 +23,11 @@ There are two mutually exclusive ways to receive updates for our bot: `getUpdate
 
 The easiest way to create an application is to make it work through a webhook. Many people are deterred by the hassle of setting up a web server and the HTTPS protocol, but this is solvable. Additionally, if you have a web service/site, it is logical and beautiful to add a Telegram interface to it using a webhook bot.
 
-So, if our application will work through a webhook, we will need to write a web application. You can read more about writing web applications in Lazarus/FreePascal [here](https://) and [here](https://). You can also choose another method of receiving updates (by requesting `getUpdates`), and in this case, it is not necessary to create a web application; you can even create a desktop application since the application does not need to receive HTTP requests, only send and process responses. So we have chosen a webhook, and between CGI and FastCGI, we choose the latter as the most modern and optimal solution. You can write a web application using web-fcl or other libraries. I chose this [framework](https://).
+So, if our application will work through a webhook, we will need to write a web application. You can read more about writing web applications in Lazarus/FreePascal [here](https://wiki.freepascal.org/Networking). You can also choose another method of receiving updates (by requesting `getUpdates`), and in this case, it is not necessary to create a web application; you can even create a desktop application since the application does not need to receive HTTP requests, only send and process responses. So we have chosen a webhook, and between CGI and FastCGI, we choose the latter as the most modern and optimal solution. You can write a web application using web-fcl or other libraries. I chose this [framework](https://github.com/risoflora/brookfreepascal).
 
 ### 2.2 Configuring the web server
 
-I posted a tutorial on configuring a web server to work with the Brook framework on [this forum](https://). In short, virtual hosting is not suitable on this forum. In short, virtual hosting is not suitable for these purposes, but you can use a virtual or dedicated server.
+In short, virtual hosting is not suitable for these purposes, but you can use a virtual or dedicated server.
 
 ### 2.3 HTTPS
 
