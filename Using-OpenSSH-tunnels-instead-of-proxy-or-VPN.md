@@ -16,15 +16,15 @@
 
 2. Steps:
 
-  2.1. Check if port TCP/443 is really closed. For that, open a terminal or a prompt command and type
+2.1. Check if port TCP/443 is really closed. For that, open a terminal or a prompt command and type
    
         netstat -a -n
 
-  if this port is closed, you **SHOULD NOT** see this line (translate it to your OS language)
+if this port is closed, you **SHOULD NOT** see this line (translate it to your OS language)
 
         tcp        0      0 127.0.0.1:443           0.0.0.0:*               LISTEN 
 
-  if you see this line on the netstat output, port TCP/443 is being used by another program. Stop the application or service that are using this port and check this again.
+if you see this line on the netstat output, port TCP/443 is being used by another program. Stop the application or service that are using this port and check this again.
 
 
   2.2. On terminal or a prompt command yet, using ssh client, login on your VPS with (this step will test requisites a,c and d)
