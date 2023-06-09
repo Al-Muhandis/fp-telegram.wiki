@@ -1,14 +1,14 @@
-Pre-requisites:
+1. Pre-requisites:
 
-a) VPS Server (better if it is hosted on another country) ;
+a. VPS Server (better if it is hosted on another country) ;
 
-b) Admin rights on your OS;
+b. Admin rights on your OS;
 
-c) Port TCP/443 free on your system, without any webserver or another kind of service listening on this port;
+c. Port TCP/443 free on your system, without any webserver or another kind of service listening on this port;
 
-d) SSH access on your VPS thought private/public key, instead of password method;
+d. SSH access on your VPS thought private/public key, instead of password method;
 
-e) WINDOWS ONLY: need install SSH Server Client. 
+e. WINDOWS ONLY: need install SSH Server Client. 
 
 Recomended:
 
