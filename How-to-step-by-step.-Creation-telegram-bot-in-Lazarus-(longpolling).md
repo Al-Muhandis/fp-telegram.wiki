@@ -20,7 +20,7 @@ This longpolling is characterized by receiving updates by constantly requesting 
 
 Long polling can be used for a wide range of applications: GUI and non-GUI embedded applications, daemons and services, etc. Webhooks are designed for web servers and require the creation of an endpoint on the side of the serviced application.
 
-## 2 Creating an application in FreePascal
+## 2 Creating an application in Lazarus IDE
 ### 2.1 Longpolling, designtime component
 
 The easiest way to create an application with telegram bot is DTLongPolBot component. Just specify token for it and the HelloWorld bot is ready!
