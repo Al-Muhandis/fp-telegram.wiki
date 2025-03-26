@@ -31,8 +31,8 @@ uses
 const
   { You will receive a token when you create your bot using @BotFather.
     See the section: Creating a Telegram bot in Lazarus (Longpolling) (Guides & Tutorials)}
-  BOT_TOKEN = '7429426125:AAEvL47QGHNKk9AHrUwrmpY7KGcFGBb3KA8';
-  CHAT_ID = 120881704; // Replace it with the real recipient's chat_id
+  BOT_TOKEN = 'YOUR_TOKEN';
+  CHAT_ID = 123456789; // Replace it with the real recipient's chat_id
 
 var
   Reply: String;
