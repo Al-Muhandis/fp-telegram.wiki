@@ -22,16 +22,21 @@ See the [Installation Guide](https://github.com/Al-Muhandis/fp-telegram/wiki/Ins
 A simple bot example:
 
 ```pascal
-program SendMessageExample;
+program QuickStart;
 
 {$mode objfpc}{$H+}
 
 uses
-  fptelegram, SysUtils;
+  {$IFDEF UNIX}
+  cthreads,
+  {$ENDIF}
+  Classes, fptelegram, SysUtils, tgsendertypes;
 
 const
-  BOT_TOKEN = 'YOUR_BOT_TOKEN';
-  CHAT_ID = 123456789; // Replace it with the real recipient's chat_id
+  { You will receive a token when you create your bot using @BotFather.
+    See the section: Creating a Telegram bot in Lazarus (Longpolling) (Guides & Tutorials)}
+  BOT_TOKEN = '7429426125:AAEvL47QGHNKk9AHrUwrmpY7KGcFGBb3KA8';
+  CHAT_ID = 120881704; // Replace it with the real recipient's chat_id
 
 var
   Reply: String;
@@ -40,8 +45,7 @@ begin
     WriteLn('Message sent successfully')
   else
     WriteLn('Error sending message: ', Reply);
-end.
-
+end.    
 ```
 ## Guides & Tutorials
 - [Creating a Telegram bot in Lazarus (Longpolling)](https://github.com/Al-Muhandis/fp-telegram/wiki/How-to-step-by-step.-Creation-telegram-bot-in-Lazarus-(longpolling))
