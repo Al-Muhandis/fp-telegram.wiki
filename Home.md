@@ -22,16 +22,26 @@ See the [Installation Guide](https://github.com/Al-Muhandis/fp-telegram/wiki/Ins
 A simple bot example:
 
 ```pascal
+program SendMessageExample;
+
+{$mode objfpc}{$H+}
+
 uses
-  fptelegram;
+  fptelegram, SysUtils;
+
+const
+  BOT_TOKEN = 'YOUR_BOT_TOKEN';
+  CHAT_ID = 123456789; // Replace it with the real recipient's chat_id
 
 var
-  Bot: TTelegramBot;
-
+  Reply: String;
 begin
-  Bot := TTelegramBot.Create('YOUR_BOT_TOKEN');
-  Bot.Run;
+  if TgBotSendMessage(BOT_TOKEN, CHAT_ID, 'Hello from fp-telegram!', Reply) then
+    WriteLn('Message sent successfully')
+  else
+    WriteLn('Error sending message: ', Reply);
 end.
+
 ```
 ## Guides & Tutorials
 - [Creating a Telegram bot in Lazarus (Longpolling)](https://github.com/Al-Muhandis/fp-telegram/wiki/How-to-step-by-step.-Creation-telegram-bot-in-Lazarus-(longpolling))
