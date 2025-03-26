@@ -11,10 +11,6 @@
 
 ## Installation
 
-[How to step by step. Creation telegram bot in Lazarus (longpolling)](https://github.com/Al-Muhandis/fp-telegram/wiki/How-to-step-by-step.-Creation-telegram-bot-in-Lazarus-(longpolling))
-
-[How-to step-by-step. Creation telegram bot in Lazarus (webhook)](https://github.com/Al-Muhandis/fp-telegram/wiki/How-to-step-by-step.-Creation-telegram-bot-in-Lazarus-(webhook))
-
 See the [Installation Guide](https://github.com/Al-Muhandis/fp-telegram/wiki/Installation).
 
 
