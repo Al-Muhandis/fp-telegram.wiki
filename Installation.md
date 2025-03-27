@@ -47,16 +47,16 @@ If you need the latest features and fixes, it's recommended to install fp-telegr
 
 fp-telegram can be used in two ways:
 
-* *Runtime* libraries (fptelegram.lpk or fptelegram_ex.lpk) – These are required to use the framework in your projects.
+* **Runtime** libraries (fptelegram.lpk or fptelegram_ex.lpk) – These are required to use the framework in your projects.
 
-* *Design-Time* package (fptelegram_dt.lpk) – Installs the TDTLongPollBot component on the Lazarus IDE palette.
+* **Design-Time** package (fptelegram_dt.lpk) – Installs the TDTLongPollBot component on the Lazarus IDE palette.
 
 ### Installing TDTLongPollBot Component
-1. Install fpteleg* ram_dt.lpk via Lazarus Package Manager.
-2. After Lazarus restarts, find the *TDTLongPollBot* component in the component palette.
+1. Install **fptelegram_dt.lpk** via Lazarus Package Manager.
+2. After Lazarus restarts, find the **TDTLongPollBot** component in the component palette (**Misc** tab).
 3. Drag and drop it onto a form.
 4. Set the bot token in the properties.
 
-(Insert screenshot of TDTLongPollBot component in Lazarus IDE here)
+![изображение](https://github.com/user-attachments/assets/12902dba-3e69-448e-9236-8b4cf71d9ad6)
 
 Now, you have a working bot without writing a single line of code! 🎉
