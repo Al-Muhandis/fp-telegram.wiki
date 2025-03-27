@@ -15,7 +15,7 @@ To install via OPM:
 4. Select the package and click **Install**.  
 5. Restart Lazarus to apply the changes.  
 
-*(Insert screenshot of OPM with fptelegram selected here)*  
+![изображение](https://github.com/user-attachments/assets/4043053d-1064-4215-99b0-28a9f0441c41)  
 
 ---
 
@@ -39,7 +39,7 @@ If you need the latest features and fixes, it's recommended to install fp-telegr
 
 5. Lazarus will restart and apply the package.
 
-(Insert screenshot of Lazarus package installation here)
+![изображение](https://github.com/user-attachments/assets/d717a06f-8fcc-402d-8eab-30d68dd1b43b)
 
 ---
 
