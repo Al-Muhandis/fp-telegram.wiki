@@ -39,7 +39,7 @@ If you need the latest features and fixes, it's recommended to install fp-telegr
 
 5. Lazarus will restart and apply the package.
 
-![изображение](https://github.com/user-attachments/assets/d717a06f-8fcc-402d-8eab-30d68dd1b43b)
+![изображение](https://github.com/user-attachments/assets/e7b07687-788a-46c1-a6f2-2ee11c2788bc)
 
 ---
 
